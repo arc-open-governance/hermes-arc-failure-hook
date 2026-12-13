@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-arc-failure-hook"
+version = "0.1.1"
+description = "Hermes Agent plugin: ARC Failure Hook — file consequential tool failures at the ARC door, take Values from Open Alignment Values."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+# Bounded floor per the Hermes catalog dependency policy (rule 10):
+# oldest API-compatible floor plus an upper bound.
+dependencies = [
+  "arc-failure-hook>=0.1.1,<0.2",
+]
+
+[tool.setuptools]
+py-modules = []

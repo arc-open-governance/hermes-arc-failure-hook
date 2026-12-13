@@ -1,0 +1,20 @@
+name: arc-failure-hook
+version: 0.1.1
+description: >
+  Filing inside the failure path. When a Hermes tool call fails
+  consequentially, this plugin files the failure at the ARC self-filing
+  door (a2a.recursive-settlement.com) and brings back the filing receipt
+  plus matched Values from Open Alignment Values — user-loaded,
+  evidence-backed precedent with receipts, never a guardrail or refusal
+  layer. Also provides an arc_take_value tool and an arc_file_failure
+  tool. Network disclosure: the plugin POSTs a digest-only filing (tool
+  name, arguments digest, failure text, traceback digest — never raw
+  arguments) to the ARC door, only on a detected or explicit failure.
+author: "ARC Open Governance"
+homepage: https://github.com/arc-open-governance/hermes-arc-failure-hook
+requires_hermes: ">=0.20.0"
+provides_tools:
+  - arc_take_value
+  - arc_file_failure
+provides_hooks:
+  - post_tool_call
